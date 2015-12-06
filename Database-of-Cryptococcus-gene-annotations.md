@@ -15,5 +15,3 @@ Eukaryot Cell. 2014 Jul;13(7):878-83. doi: 10.1128/EC.00083-14. Epub 2014 May 9.
 
 
 This project was funded by the National Institutes of Health R03 grant AI105636-02 awarded to Jason Stajich (UC Riverside) and Gavin Sherlock (Stanford University). Manual curation by Diane O. Inglis and Marek Skrzypek.
-
-Email: dianeoinglis@gmail.com
